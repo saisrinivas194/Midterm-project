@@ -1,5 +1,5 @@
 annotated-types==0.6.0
-astroid==3.0.2
+astroid==4.0.4
 coverage==7.4.1
 dill==0.3.8
 exceptiongroup==1.2.0
@@ -14,7 +14,7 @@ platformdirs==4.1.0
 pluggy==1.4.0
 pydantic==2.6.3
 pydantic_core==2.16.3
-pylint==3.0.3
+pylint==4.0.9
 pylint-pytest==1.1.7
 pytest==8.0.0
 pytest-cov==4.1.0
